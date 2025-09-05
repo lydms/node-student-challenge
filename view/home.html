@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>Home</title>
+<link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+<nav>
+  <a href="/">Home</a> | <a href="/users">Users</a>
+</nav>
+
+<h1>Ajouter un étudiant</h1>
+<form action="/add" method="POST">
+    <div class="field-form">
+        <label>Nom:</label>
+        <input type="text" name="name" required>
+    </div>
+    <div class="field-form">
+        <label>Né(e) le:</label>
+        <input type="date" name="birth" required>
+    </div>
+    <div class="form-button">
+        <button type="submit">Ajouter</button>
+    </div>
+</form>
+</body>
+</html>

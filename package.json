@@ -1,0 +1,17 @@
+{
+  "name": "challenge-final",
+  "version": "1.0.0",
+  "description": "Application Node.js pour gérer les étudiants sans Express",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "dayjs": "^1.11.18",
+    "dotenv": "^17.2.2"
+  }
+}
+
